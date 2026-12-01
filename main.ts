@@ -9,12 +9,13 @@ import { buildDossier, DossierError } from "./vendor/makefun-game.ts";
  */
 async function main(): Promise<void> {
   const outputDir = process.env.MAKEFUN_OUTPUT_DIR || "/output";
+  const botDir = process.env.MAKEFUN_BOT_DIR || new URL(".", import.meta.url).pathname;
 
   try {
     mkdirSync(outputDir, { recursive: true });
 
-    cpSync(resolve("game"), resolve(outputDir, "game"), { recursive: true });
-    cpSync(resolve("screenshots"), resolve(outputDir, "screenshots"), {
+    cpSync(resolve(botDir, "game"), resolve(outputDir, "game"), { recursive: true });
+    cpSync(resolve(botDir, "screenshots"), resolve(outputDir, "screenshots"), {
       recursive: true,
     });
 
