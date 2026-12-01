@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>PRISM PULSE - Neon Wave-Survival Arcade Game</title>
+  <style>
+    body {
+      margin: 0;
+      padding: 0;
+      background-color: #030308;
+      color: #00f3ff;
+      font-family: monospace;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      justify-content: center;
+      min-height: 100vh;
+      overflow: hidden;
+    }
+    #gameContainer {
+      position: relative;
+      box-shadow: 0 0 40px rgba(0, 243, 255, 0.25);
+      border: 2px solid #1a1a3a;
+      border-radius: 8px;
+      overflow: hidden;
+      background-color: #06060c;
+    }
+    canvas {
+      display: block;
+      background-color: #06060c;
+      cursor: crosshair;
+    }
+    .info {
+      margin-top: 12px;
+      font-size: 13px;
+      color: #8888aa;
+      text-align: center;
+      letter-spacing: 1px;
+    }
+  </style>
+</head>
+<body>
+  <div id="gameContainer">
+    <canvas id="gameCanvas" width="960" height="540"></canvas>
+  </div>
+  <div class="info">PRISM PULSE &bull; WASD / Arrows to Move &bull; Mouse to Aim &bull; Click / Space to Fire</div>
+
+  <script type="module" src="src/game.js"></script>
+</body>
+</html>
